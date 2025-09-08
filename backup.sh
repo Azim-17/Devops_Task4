@@ -3,8 +3,9 @@
 MAIN_DIR="/Users/apple/mail_backup"
 BACKUP_DIR="/Users/apple/backup/backup_$(date +"%Y-%m-%d_%H-%M-%S")"
 
-START_DATE="2024-09-01"
-END_DATE="2024-09-02"
+
+read -p "Enter start date (YYYY-MM-DD): " START_DATE
+read -p "Enter end date (YYYY-MM-DD): " END_DATE
 
 mkdir -p "$BACKUP_DIR"
 
